@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="only light">
+<meta name="color-scheme" content="light dark">
 <meta name="supported-color-schemes" content="light">
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,13 +16,20 @@
    PICTURE: 邁阿密陽台早餐的橫向場景，Tierney 與 Harris 隔桌對坐；第一幕是清晨的波士頓辦公室
    COLOUR and TYPE: 深海藍機殼、朝陽橘、海水藍；Noto Sans TC 900 標題 + Space Grotesk 英文標籤
    LAYOUT: 舞台在上、對話與選項在下，置中 1100px，手機直接堆疊 */
-:root{color-scheme:only light;--bg:#D6F1FB;--shell:#FFFDF8;--panel:#EEF9FD;--line:#A8DCF0;--ink:#36506E;--mute:#6E8CA8;--sun:#F78DB6;--sea:#4FB9E3;--tie:#3B76B8;--har:#CC6420;--bra:#2E9460;--bad:#DE4F74;--frame:#8FD0EC;--bar:#C4EBFA}
+:root{color-scheme:light dark;--bg:#D6F1FB;--shell:#FFFDF8;--panel:#EEF9FD;--line:#A8DCF0;--ink:#36506E;--mute:#6E8CA8;--sun:#F78DB6;--sea:#4FB9E3;--tie:#3B76B8;--har:#CC6420;--bra:#2E9460;--bad:#DE4F74;--frame:#8FD0EC;--bar:#C4EBFA}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans TC',system-ui,sans-serif;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .wrap{max-width:1100px;margin:0 auto;padding:clamp(12px,3vw,32px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* 深色模式：維持同一套粉彩配色，讓瀏覽器知道本頁已自行處理深色模式，不再強制反轉 */
+@media (prefers-color-scheme: dark){
+ html,body{background-color:#D6F1FB!important;color:#36506E!important}
+ :root{--bg:#D6F1FB;--shell:#FFFDF8;--panel:#EEF9FD;--line:#A8DCF0;--ink:#36506E;--mute:#6E8CA8}
+}
 </style>
 </head>
 <body>
